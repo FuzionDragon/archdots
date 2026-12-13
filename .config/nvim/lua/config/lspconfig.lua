@@ -40,6 +40,10 @@ vim.lsp.config("harper_ls", {
     },
   },
 })
+vim.lsp.config("bashls", {
+  cmd = { "bash-language-server", "start" },
+  filetypes = { "bash", "sh" },
+})
 
 vim.lsp.enable("lua_ls")
 vim.lsp.enable("ts_ls")
@@ -51,8 +55,9 @@ vim.lsp.enable("harper-ls")
 vim.lsp.enable("jsonls")
 vim.lsp.enable("html-ls")
 vim.lsp.enable("qmlls")
-vim.lsp.enable("bash-language-server")
+vim.lsp.enable("bashls")
 vim.lsp.enable("rust_analyzer")
+vim.lsp.enable("astro-ls")
 
 vim.api.nvim_create_autocmd("LspAttach", {
   callback = function(args)

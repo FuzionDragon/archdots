@@ -16,9 +16,9 @@ fi
 PATH=$PATH:~/.cargo/bin
 
 # Android studion env
-export JAVA_HOME=/opt/android-studio/jbr
-export ANDROID_HOME="$HOME/Android/Sdk"
-export NDK_HOME="$ANDROID_HOME/ndk/$(ls -1 $ANDROID_HOME/ndk)"
+#export JAVA_HOME=/opt/android-studio/jbr
+#export ANDROID_HOME="$HOME/Android/Sdk"
+#export NDK_HOME="$ANDROID_HOME/ndk/$(ls -1 $ANDROID_HOME/ndk)"
 
 # Man export to Neovim
 export MANPAGER="nvim +Man!"

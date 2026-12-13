@@ -13,7 +13,7 @@ font_weight = 800
 
 start  = ["workspaces","wallpaper", "packages", "tray"]
 center = ["media"]
-end    = ["brightness", "volume", "network",  "battery", "clock", "control-center"]
+end    = ["brightness", "output_volume", "input_volume", "network",  "battery", "clock", "control-center"]
 
 widget_spacing = 10
 group_by_workspace = true
@@ -39,6 +39,12 @@ color = "primary"
 [widget.volume]
 color = "primary"
 
+[widget.input_volume]
+color = "primary"
+
+[widget.output_volume]
+color = "primary"
+
 [widget.network]
 color = "primary"
 
@@ -58,3 +64,17 @@ color = "primary"
 [shell.shadow]
 direction = "down_right"
 alpha     = 0.55
+
+[lockscreen_widgets]
+enabled = true
+
+[lockscreen_widgets.widget.clock_main]
+type     = "clock"
+cx         = 1600.0
+cy         = 120.0
+box_width  = 360.0
+box_height = 120.0
+rotation   = 0.0
+
+[lockscreen_widgets.widget.clock_main.settings]
+format = "{:%H:%M}"

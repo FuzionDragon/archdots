@@ -198,3 +198,6 @@ To apply my Kanata bindings, make sure it is enabled as a systemd service, **[di
 
 If you wish to have it be globally available copy the config file from .config to /etc/kanata/config.kbd
 
+### Neovim and N-Grams
+
+There is an enabled LSP for the LaTex Language Server in the configurations. In order to allow grammar checking, download the N-gram data from this [ngram-data link](https://languagetool.org/download/ngram-data/) and move it into the correct directory (or update it if you need to).

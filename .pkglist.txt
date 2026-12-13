@@ -7,7 +7,6 @@ amsynth-common
 amsynth-dssi
 amsynth-standalone
 amsynth-vst
-android-tools
 apparmor
 appmenu-gtk-module
 arch-audit
@@ -48,6 +47,7 @@ cmake
 cmus
 cpio
 cryptsetup
+cups
 dmidecode
 dnsmasq
 docker
@@ -109,6 +109,7 @@ midi_matrix.lv2
 mpv
 neovim
 networkmanager
+nmap
 noctalia
 nodejs
 noise-repellent
@@ -132,6 +133,7 @@ pdfgrep
 picard
 piper
 pipewire-alsa
+playerctl
 pnpm
 polkit-gnome
 prismlauncher
@@ -149,6 +151,7 @@ rkhunter
 rofi
 rust-analyzer
 rustup
+shellcheck
 showmethekey
 silicon
 slurp
@@ -156,6 +159,7 @@ smartmontools
 snapper
 sof-firmware
 spdlog
+spice-vdagent
 sqlitebrowser
 steam
 stow

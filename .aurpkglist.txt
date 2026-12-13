@@ -1,7 +1,6 @@
 chkrootkit
 downgrade
 kanata-bin
-localsend-bin
 nordzy-cursors
 nordzy-hyprcursors
 oh-my-posh-bin

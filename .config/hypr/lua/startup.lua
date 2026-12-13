@@ -11,6 +11,7 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd(UWSM_PREFIX .. "gsettings set org.gnome.desktop.interface cursor-theme 'Nordzy-cursors'")
 	hl.exec_cmd(UWSM_PREFIX .. "gsettings set org.gnome.desktop.interface cursor-size 24")
 	hl.exec_cmd("dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP")
+	hl.exec_cmd(UWSM_PREFIX .. "playerctld daemon")
 
 	hl.exec_cmd(UWSM_PREFIX .. "kitty cmus", { workspace = "special:music silent" })
 end)
